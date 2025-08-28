@@ -14,7 +14,7 @@ A Laravel application for managing contacts with XML import functionality.
 
 1. Clone the repository
 ```bash
-git clone <your-repository-url>
+git clone [<your-repository-url>](https://github.com/Keshavbhatt0007/contact-xml-import.git)
 cd contact-xml-import
 ```
 
@@ -37,9 +37,9 @@ php artisan key:generate
 
 5. Configure your database in `.env`:
 ```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
+DB_CONNECTION=pgsql
+DB_HOST=localhost
+DB_PORT=5432
 DB_DATABASE=your_database_name
 DB_USERNAME=your_username
 DB_PASSWORD=your_password
